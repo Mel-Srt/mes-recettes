@@ -25,8 +25,8 @@ function infos(r) {
 }
 
 // La photo disparaît simplement si son adresse ne répond plus.
-function photo(r) {
-  const img = el("img", null, { src: r.photo, alt: r.titre, class: "photo", loading: "lazy" });
+function photo(r, style = "photo") {
+  const img = el("img", null, { src: r.photo, alt: r.titre, class: style, loading: "lazy" });
   img.onerror = () => img.remove();
   return img;
 }
@@ -52,8 +52,10 @@ function afficherListe() {
 
   $("cartes").replaceChildren(...visibles.map((r) => {
     const lien = el("a", null, { href: `#${r.id}` });
-    if (r.photo) lien.append(photo(r));
-    lien.append(el("h2", r.titre), el("p", infos(r), { class: "infos" }));
+    const texte = el("div");
+    texte.append(el("h2", r.titre), el("p", infos(r), { class: "infos" }));
+    if (r.photo) lien.append(photo(r, "vignette"));
+    lien.append(texte);
     const li = el("li");
     li.append(lien);
     return li;
