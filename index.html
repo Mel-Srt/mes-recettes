@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mes recettes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><a href="#">Mes recettes</a></header>
+  <main>
+    <section id="liste">
+      <input id="recherche" type="search" placeholder="Chercher une recette ou un ingrédient" aria-label="Chercher">
+      <div id="types" class="filtres"></div>
+      <div id="tags" class="filtres"></div>
+      <ul id="cartes"></ul>
+      <p id="vide" hidden>Aucune recette ne correspond.</p>
+    </section>
+    <article id="fiche" hidden></article>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

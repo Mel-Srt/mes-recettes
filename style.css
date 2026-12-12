@@ -1,0 +1,20 @@
+:root { --fond:#fbf7f0; --carte:#fff; --texte:#2b2622; --doux:#776d63; --accent:#b4532a; --trait:#e8dfd2; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin:0; background:var(--fond); color:var(--texte); font:17px/1.55 system-ui, sans-serif; }
+header, main { max-width:760px; margin:auto; padding:16px; }
+header a { font:700 2rem Georgia, serif; color:var(--accent); text-decoration:none; }
+h1, h2 { font-family:Georgia, serif; line-height:1.2; }
+input[type=search] { width:100%; padding:12px 14px; font:inherit; border:1px solid var(--trait); border-radius:10px; background:var(--carte); }
+.filtres { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+button { font:inherit; padding:5px 14px; border:1px solid var(--trait); border-radius:99px; background:var(--carte); color:var(--texte); cursor:pointer; }
+button[aria-pressed=true] { background:var(--accent); border-color:var(--accent); color:#fff; }
+#cartes { list-style:none; padding:0; display:grid; gap:12px; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); }
+#cartes a { display:block; height:100%; padding:16px; background:var(--carte); border:1px solid var(--trait); border-radius:14px; color:inherit; text-decoration:none; }
+#cartes a:hover { border-color:var(--accent); }
+#cartes h2 { margin:0 0 8px; font-size:1.2rem; }
+.infos { color:var(--doux); font-size:.9rem; margin:0; }
+.personnes { display:flex; align-items:center; gap:12px; }
+.personnes button { width:38px; height:38px; padding:0; font-size:1.3rem; }
+li { margin-bottom:6px; }
+a { color:var(--accent); }

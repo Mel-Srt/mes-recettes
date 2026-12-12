@@ -1,0 +1,28 @@
+[
+  {
+    "id": "polenta-rotie-provencale",
+    "titre": "Polenta rôtie à la provençale",
+    "type": "plat",
+    "tags": ["végétarien"],
+    "personnes": 4,
+    "preparation": 5,
+    "cuisson": 24,
+    "source": "https://jow.fr/recipes/polenta-rotie-a-la-provencale-82172t857gpc00zb00i4",
+    "ingredients": [
+      { "nom": "polenta", "quantite": 200, "unite": "g" },
+      { "nom": "lait", "quantite": 1000, "unite": "ml" },
+      { "nom": "parmesan râpé", "quantite": 80, "unite": "g" },
+      { "nom": "tomates séchées", "quantite": 160, "unite": "g" },
+      { "nom": "roquette", "quantite": 4, "unite": "poignée" },
+      { "nom": "herbes de Provence", "quantite": 4, "unite": "c. à café" },
+      { "nom": "huile d'olive", "quantite": 4, "unite": "c. à café" },
+      { "nom": "sel et poivre" }
+    ],
+    "etapes": [
+      "Préchauffer le four à 220 °C. Couper les tomates séchées en lanières.",
+      "Porter le lait à ébullition, saler et poivrer. Verser la polenta petit à petit en fouettant pendant 3 à 4 minutes, jusqu'à obtenir une texture crémeuse. Ajouter le parmesan, les tomates et les herbes.",
+      "Étaler dans un moule huilé ou tapissé de papier cuisson, lisser le dessus et enfourner 20 minutes.",
+      "Quand le dessus est doré, découper en pavés et servir avec la roquette assaisonnée."
+    ]
+  }
+]
