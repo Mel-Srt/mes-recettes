@@ -53,5 +53,91 @@
       "Émiettez le cube de bouillon dans la cuve, puis versez 400 ml d'eau pour permettre la cuisson sous pression.",
       "Mélangez délicatement, fermez le couvercle et lancez le mode Cuisson sous pression pendant 15 minutes."
     ]
+  },
+  {
+    "id": "empanadas-poulet",
+    "titre": "Empanadas au poulet, salade au maïs",
+    "type": "plat",
+    "tags": [],
+    "personnes": 4,
+    "preparation": 50,
+    "photo": "images/empanadas-poulet.png",
+    "source": "https://www.hellofresh.fr/recipes/empanadas-de-pollo-chaussons-au-poulet-64073c51683721c9a32b07ce",
+    "ingredients": [
+      {
+        "nom": "pâte à tarte",
+        "pluriel": "pâtes à tarte",
+        "quantite": 1
+      },
+      {
+        "nom": "blanc de poulet",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "chair de tomates",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "maïs en conserve",
+        "quantite": 140,
+        "unite": "g"
+      },
+      {
+        "nom": "salade en sachet",
+        "quantite": 60,
+        "unite": "g"
+      },
+      {
+        "nom": "oignon",
+        "pluriel": "oignons",
+        "quantite": 1
+      },
+      {
+        "nom": "tête d'ail",
+        "pluriel": "têtes d'ail",
+        "quantite": 1
+      },
+      {
+        "nom": "sachet d'épices mexicaines",
+        "pluriel": "sachets d'épices mexicaines",
+        "quantite": 0.5
+      },
+      {
+        "nom": "cube de bouillon de volaille",
+        "pluriel": "cubes de bouillon de volaille",
+        "quantite": 0.5
+      },
+      {
+        "nom": "huile d'olive",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "cassonade",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "vinaigre de vin rouge ou de cidre",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "un filet de lait"
+      },
+      {
+        "nom": "sel et poivre"
+      }
+    ],
+    "etapes": [
+      "Préchauffer le four à 210 °C (190 °C en chaleur tournante) et garder les pâtes au frais. Hacher finement l'oignon, ciseler l'ail, couper le poulet en petits dés et égoutter le maïs.",
+      "Dans un filet d'huile d'olive à feu moyen-vif, faire revenir l'oignon, l'ail et la cassonade 2 à 3 minutes, puis saler. Ajouter la chair de tomates, les épices selon le piquant souhaité et le bouillon émietté. Remuer quelques secondes.",
+      "Ajouter le poulet, couvrir et laisser mijoter 3 à 5 minutes à feu moyen, jusqu'à ce que la sauce soit épaisse. Saler, poivrer et laisser refroidir la farce à découvert environ 10 minutes.",
+      "Préparer la vinaigrette dans un saladier avec un filet d'huile d'olive, le vinaigre, le sel et le poivre.",
+      "Étaler chaque pâte et la couper en 4. Humidifier les bords, garnir sans trop charger, replier en triangle et sceller à la fourchette. Poser sur une plaque avec du papier cuisson, badigeonner de lait et enfourner 18 à 20 minutes, jusqu'à ce que les empanadas soient dorées.",
+      "Juste avant de servir, mélanger le maïs et la salade avec la vinaigrette. Servir avec les empanadas et, s'il en reste, le surplus de farce."
+    ]
   }
 ]
