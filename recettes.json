@@ -67,47 +67,47 @@
       {
         "nom": "pâte à tarte",
         "pluriel": "pâtes à tarte",
-        "quantite": 1
+        "quantite": 2
       },
       {
         "nom": "blanc de poulet",
-        "quantite": 200,
+        "quantite": 400,
         "unite": "g"
       },
       {
         "nom": "chair de tomates",
-        "quantite": 200,
+        "quantite": 390,
         "unite": "g"
       },
       {
         "nom": "maïs en conserve",
-        "quantite": 140,
+        "quantite": 285,
         "unite": "g"
       },
       {
         "nom": "salade en sachet",
-        "quantite": 60,
+        "quantite": 100,
         "unite": "g"
       },
       {
         "nom": "oignon",
         "pluriel": "oignons",
-        "quantite": 1
+        "quantite": 2
       },
       {
         "nom": "tête d'ail",
         "pluriel": "têtes d'ail",
-        "quantite": 1
+        "quantite": 2
       },
       {
         "nom": "sachet d'épices mexicaines",
         "pluriel": "sachets d'épices mexicaines",
-        "quantite": 0.5
+        "quantite": 1
       },
       {
         "nom": "cube de bouillon de volaille",
         "pluriel": "cubes de bouillon de volaille",
-        "quantite": 0.5
+        "quantite": 1
       },
       {
         "nom": "huile d'olive",
@@ -116,12 +116,12 @@
       },
       {
         "nom": "cassonade",
-        "quantite": 1,
+        "quantite": 2,
         "unite": "c. à café"
       },
       {
         "nom": "vinaigre de vin rouge ou de cidre",
-        "quantite": 1,
+        "quantite": 2,
         "unite": "c. à café"
       },
       {
