@@ -7,7 +7,7 @@
     "personnes": 4,
     "preparation": 5,
     "cuisson": 24,
-    "photo": "https://static.jow.fr/1200x630/patterns/yolk-03-202309.png_merge_recipes/yEHVFjJ6Dy.png.jpg",
+    "photo": "images/polenta-rotie.png",
     "source": "https://jow.fr/recipes/polenta-rotie-a-la-provencale-82172t857gpc00zb00i4",
     "ingredients": [
       { "nom": "polenta", "quantite": 200, "unite": "g" },
