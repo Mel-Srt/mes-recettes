@@ -32,15 +32,16 @@ function photo(r, style = "photo") {
 }
 
 function afficherListe() {
-  $("types").replaceChildren(...Object.entries(TYPES).map(([cle, nom]) =>
+  // Une seule catégorie à la fois ; les tags, eux, se cumulent.
+  $("types").replaceChildren(...[[null, "Tout"], ...Object.entries(TYPES)].map(([cle, nom]) =>
     bouton(nom, filtres.type === cle, () => {
-      filtres.type = filtres.type === cle ? null : cle;
+      filtres.type = cle;
       afficherListe();
     })));
 
   const tags = [...new Set(recettes.flatMap((r) => r.tags))].sort((a, b) => a.localeCompare(b, "fr"));
   $("tags").replaceChildren(...tags.map((tag) =>
-    bouton(tag, filtres.tags.has(tag), () => {
+    bouton(`#${tag}`, filtres.tags.has(tag), () => {
       if (!filtres.tags.delete(tag)) filtres.tags.add(tag);
       afficherListe();
     })));
