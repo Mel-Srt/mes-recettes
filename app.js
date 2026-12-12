@@ -102,7 +102,8 @@ function afficherFiche(r) {
     ...(r.photo ? [photo(r)] : []),
     reglage,
     el("h2", "Ingrédients"), ingredients,
-    el("h2", "Préparation"), etapes);
+    el("h2", "Préparation"), etapes,
+    ...(r.note ? [el("h2", "Note"), el("p", r.note)] : []));
   if (r.source?.startsWith("https://")) {
     $("fiche").append(el("a", "Recette d'origine", { href: r.source, target: "_blank", rel: "noopener" }));
   }

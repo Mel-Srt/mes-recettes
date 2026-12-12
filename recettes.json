@@ -8,6 +8,7 @@
     "preparation": 5,
     "cuisson": 24,
     "photo": "images/polenta-rotie.png",
+    "note": "Accompagner avec une sauce au fromage blanc.",
     "source": "https://jow.fr/recipes/polenta-rotie-a-la-provencale-82172t857gpc00zb00i4",
     "ingredients": [
       { "nom": "polenta", "quantite": 200, "unite": "g" },
