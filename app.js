@@ -71,7 +71,12 @@ function ingredient(i, facteur) {
   if (unite === "g" && q >= 1000) { q /= 1000; unite = "kg"; }
   const nombre = q.toLocaleString("fr-FR", { maximumFractionDigits: 2 });
   if (unite === "poignée" && q >= 2) unite = "poignées";
-  if (!unite) return `${nombre} ${i.nom}`;
+  if (!unite) {
+    const nom = q >= 2 ? i.pluriel || i.nom : i.nom;
+    const fractions = { 0.25: "¼", 0.5: "½", 0.75: "¾" };
+    const entier = Math.floor(q), reste = fractions[q - entier];
+    return `${reste ? (entier || "") + reste : nombre} ${nom}`;
+  }
   const liaison = /^[aeiouyàâéèêîôûh]/i.test(i.nom) ? "d'" : "de ";
   return `${nombre} ${unite} ${liaison}${i.nom}`;
 }

@@ -26,5 +26,32 @@
       "Étaler dans un moule huilé ou tapissé de papier cuisson, lisser le dessus et enfourner 20 minutes.",
       "Quand le dessus est doré, découper en pavés et servir avec la roquette assaisonnée."
     ]
+  },
+  {
+    "id": "potee-au-chou",
+    "titre": "Potée au chou",
+    "type": "plat",
+    "tags": ["cookeo", "hiver"],
+    "personnes": 4,
+    "photo": "images/potee-chou.png",
+    "ingredients": [
+      { "nom": "chou vert", "pluriel": "choux verts", "quantite": 0.5 },
+      { "nom": "carotte", "pluriel": "carottes", "quantite": 4 },
+      { "nom": "pomme de terre", "pluriel": "pommes de terre", "quantite": 6 },
+      { "nom": "oignon", "pluriel": "oignons", "quantite": 1 },
+      { "nom": "saucisse fumée", "pluriel": "saucisses fumées", "quantite": 4 },
+      { "nom": "lardons fumés", "quantite": 200, "unite": "g" },
+      { "nom": "bouquet garni", "pluriel": "bouquets garnis", "quantite": 1 },
+      { "nom": "cube de bouillon", "pluriel": "cubes de bouillon", "quantite": 1 }
+    ],
+    "etapes": [
+      "Retirez les premières feuilles du chou, enlevez le cœur dur et coupez-le en morceaux. Épluchez les carottes et coupez-les en rondelles épaisses.",
+      "Épluchez les pommes de terre et coupez-les en gros morceaux. Épluchez et émincez l'oignon.",
+      "Activez le mode Dorer du Cookeo et faites revenir les lardons fumés avec l'oignon pendant 3 à 4 minutes, en remuant régulièrement.",
+      "Ajoutez les carottes et les morceaux de chou. Mélangez et laissez revenir pendant 2 minutes.",
+      "Ajoutez les pommes de terre, les saucisses fumées entières et le bouquet garni.",
+      "Émiettez le cube de bouillon dans la cuve, puis versez 400 ml d'eau pour permettre la cuisson sous pression.",
+      "Mélangez délicatement, fermez le couvercle et lancez le mode Cuisson sous pression pendant 15 minutes."
+    ]
   }
 ]
