@@ -24,6 +24,13 @@ function infos(r) {
   return [TYPES[r.type], temps && `${temps} min`, ...r.tags].filter(Boolean).join(" · ");
 }
 
+// La photo disparaît simplement si son adresse ne répond plus.
+function photo(r) {
+  const img = el("img", null, { src: r.photo, alt: r.titre, class: "photo", loading: "lazy" });
+  img.onerror = () => img.remove();
+  return img;
+}
+
 function afficherListe() {
   $("types").replaceChildren(...Object.entries(TYPES).map(([cle, nom]) =>
     bouton(nom, filtres.type === cle, () => {
@@ -45,6 +52,7 @@ function afficherListe() {
 
   $("cartes").replaceChildren(...visibles.map((r) => {
     const lien = el("a", null, { href: `#${r.id}` });
+    if (r.photo) lien.append(photo(r));
     lien.append(el("h2", r.titre), el("p", infos(r), { class: "infos" }));
     const li = el("li");
     li.append(lien);
@@ -90,6 +98,7 @@ function afficherFiche(r) {
     el("a", "← Toutes les recettes", { href: "#" }),
     el("h1", r.titre),
     el("p", infos(r), { class: "infos" }),
+    ...(r.photo ? [photo(r)] : []),
     reglage,
     el("h2", "Ingrédients"), ingredients,
     el("h2", "Préparation"), etapes);
